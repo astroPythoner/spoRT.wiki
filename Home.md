@@ -24,6 +24,7 @@ Du stimmst der Datenerfassung durch den Entwickler der spoRT-App und der Übermi
 Um die eigenen Daten bei RevenueCat aus der Datenbank löschen zu lassen, kannst du dies jederzeit per E-Mail an [support@sportsteachersapp.com](mailto:support@sportsteachersapp.com) fordern (mit Hinweis „Löschung meiner Daten bei RevenueCat“). Erfolgt dies nicht, werden die Daten spätestens nach den gesetzlich vorgeschriebenen Aufbewahrungsfristen gelöscht. Es wird verwiesen auf die Allgemeinen Geschäftsbedingungen und Datenschutzbestimmungen von RevenueCat:
 
 Allgemeine Geschäftsbedingungen: https://www.revenuecat.com/terms
+
 Datenschutzbestimmungen: https://www.revenuecat.com/privacy
 
 Die Daten, die von RevenueCat gespeichert und zur Analyse aufbereitet werden, können unter folgendem Link eingesehen werden: https://www.revenuecat.com/dpa
