@@ -2,10 +2,10 @@
 
 Here you can find the data privacy policy for the spoRT-App (sports Rating Tracker):
 
-[Privacy policy (English)](https://appstoreconnect.apple.com/apps/1577364013/appstore/info)
+[Privacy policy (English)](https://github.com/astroPythoner/spoRT/wiki/privacy_policy)
 
 ## Deutsch
 
 Hier finden Sie die Datenschutzerklärung der spoRT-App (sport Rating Tracker):
 
-[Datenschutzerklärung (Deutsch)](https://appstoreconnect.apple.com/apps/1577364013/appstore/info)
+[Datenschutzerklärung (Deutsch)](https://github.com/astroPythoner/spoRT/wiki/Datenschutzerklärung)
