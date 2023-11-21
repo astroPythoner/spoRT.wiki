@@ -6,12 +6,15 @@ Diese Datenschutzerklärung beschreibt die Informationen, die durch die spoRT-AP
 
 Die spoRT-App benötigt Zugriff auf den lokalen Speicher, um seine Back-Ups zu speichern. Es werden zu keinem Zeitpunkt Daten der App an dritte weitergegeben oder ins Internet hochgeladen, außer der Nutzer tut dies selbst. In der App werden Daten über Schüler gesammelt und verarbeitet. Diese Daten sind:
 
-Name und Nachname:
+- Name und Nachname
+- Alter
 - Klasse
-- Noten
+- Noten (schriftlich und mündlich)
 - Leistungen in Tests
 - Stärkeneinschätzung
-- In-App Subscription
+- Ergebnisse von Abschlussprüfungen
+
+### In-App Subscription
 
 Die App enthält Funktionen, um kostenpflichtige Inhalte über den Anbieter des App-Stores des jeweiligen Geräts zu erwerben. Die App nutzt dazu die von Apple bereitgestellte technische Schnittstelle, um zu ermitteln, ob ein Kauf getätigt wurde. Dabei findet eine Kommunikation mit dem App-Store statt. Die dabei übertragenen Daten werden gemäß den Datenschutzbestimmungen des Anbieters verarbeitet und sind uns nicht zugänglich.
 
