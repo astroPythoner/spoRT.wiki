@@ -24,7 +24,7 @@ Die Übermittlung erfolgt analog den Vorschriften des Art. 46 DSGVO. RevenueCat 
 
 Du stimmst der Datenerfassung durch den Entwickler der spoRT-App und der Übermittlung an RevenueCat zu. Ist das Speichern der angegebenen Daten durch den Drittanbieter nicht erwünscht, ist die Benutzung der App von Ihnen zu unterlassen.
 
-Um die eigenen Daten bei RevenueCat aus der Datenbank löschen zu lassen, kannst du dies jederzeit per E-Mail an support[at]sportsteachersapp.com fordern (mit Hinweis „Löschung meiner Daten bei RevenueCat“). Erfolgt dies nicht, werden die Daten spätestens nach den gesetzlich vorgeschriebenen Aufbewahrungsfristen gelöscht. Es wird verwiesen auf die Allgemeinen Geschäftsbedingungen und Datenschutzbestimmungen von RevenueCat:
+Um die eigenen Daten bei RevenueCat aus der Datenbank löschen zu lassen, kannst du dies jederzeit per E-Mail an support[at-symbol]sportsteachersapp.com fordern (mit Hinweis „Löschung meiner Daten bei RevenueCat“). Erfolgt dies nicht, werden die Daten spätestens nach den gesetzlich vorgeschriebenen Aufbewahrungsfristen gelöscht. Es wird verwiesen auf die Allgemeinen Geschäftsbedingungen und Datenschutzbestimmungen von RevenueCat:
 
 Allgemeine Geschäftsbedingungen: https://www.revenuecat.com/terms
 
@@ -34,11 +34,11 @@ Die Daten, die von RevenueCat gespeichert und zur Analyse aufbereitet werden, k�
 
 ### Widerspruch / Auskunftsrecht
 
-Die App speichert keine Daten des Nutzers. Dennoch haben Sie das Recht auf Auskunft über die gespeicherten personenbezogenen Daten, deren Herkunft und Empfänger, sowie den Zweck der Datenverarbeitung. Sollten Sie Fragen dazu haben, melden Sie sich jederzeit unter support[at]sportsteachersapp.com.
+Die App speichert keine Daten des Nutzers. Dennoch haben Sie das Recht auf Auskunft über die gespeicherten personenbezogenen Daten, deren Herkunft und Empfänger, sowie den Zweck der Datenverarbeitung. Sollten Sie Fragen dazu haben, melden Sie sich jederzeit unter support[at-symbol]sportsteachersapp.com.
 
 ### Support
 
-Wenn Sie Unterstützung oder Hilfe bei der Nutzung der App benötigen, können Sie uns eine E-Mail an support[at]sportsteachersapp.com schreiben. Wenn Sie eine Support-Anfrage stellen, erhalten ich Ihre E-Mail-Adresse und ggf. andere personenbezogene sowie nicht-personenebezogene Informationen, die Sie selbst im Zusammenhang mit Ihrer Support-Anfrage eingegeben haben (“Support Information”). Die Mails werden nach dem Beantworten der Anfrage gelöscht und keine Daten bleiben gespeichert. (siehe Kontakt-Anfrage Website)
+Wenn Sie Unterstützung oder Hilfe bei der Nutzung der App benötigen, können Sie uns eine E-Mail an support[at-symbol]sportsteachersapp.com schreiben. Wenn Sie eine Support-Anfrage stellen, erhalten ich Ihre E-Mail-Adresse und ggf. andere personenbezogene sowie nicht-personenebezogene Informationen, die Sie selbst im Zusammenhang mit Ihrer Support-Anfrage eingegeben haben (“Support Information”). Die Mails werden nach dem Beantworten der Anfrage gelöscht und keine Daten bleiben gespeichert. (siehe Kontakt-Anfrage Website)
 
 Im Fall, dass sich ein Benutzer durch eine Support-Anfrage oder ein Feedback als Kind identifiziert, werde keine persönlichen Informationen eines solchen Benutzers gesammelt, gespeichert oder verwendet, und werden auf eine sichere Weise gelöscht.
 
@@ -59,4 +59,4 @@ Fabian Langer
 Wagnerstraße 6
 89155 Erbach
 
-E-Mail: support[at]sportteachersapp.com
+E-Mail: support[at-symbol]sportteachersapp.com
