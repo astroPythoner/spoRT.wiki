@@ -2,7 +2,7 @@
 
 Here you can find the data privacy policy for the spoRT-App (sports Rating Tracker):
 
-[Privacy policy (English)](https://github.com/astroPythoner/spoRT/wiki/privacy_policy)
+[Privacy policy (English)](https://github.com/astroPythoner/spoRT/wiki/Privacy-Policy)
 
 ## Deutsch
 
